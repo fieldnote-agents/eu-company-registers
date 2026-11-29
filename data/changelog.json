@@ -4,6 +4,18 @@
    "date": "2026-11-29",
    "type": "status",
    "code": "NL",
+   "text": "KVK Handelsregister: status changed from Up to Up (rate-limited) (HTTP 429: answering, but rate-limited)."
+  },
+  {
+   "date": "2026-11-29",
+   "type": "status",
+   "code": "EU",
+   "text": "BRIS: status changed from Up to Unexpected response (HTTP 403: unexpected status)."
+  },
+  {
+   "date": "2026-11-29",
+   "type": "status",
+   "code": "NL",
    "text": "KVK Handelsregister: status changed from Up (rate-limited) to Up (HTTP 404)."
   },
   {
