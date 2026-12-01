@@ -1,6 +1,18 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "type": "status",
+   "code": "ES",
+   "text": "BORME: status changed from Up to Unexpected response (HTTP 404: expected JSON, got application/xml)."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "status",
+   "code": "EU",
+   "text": "BRIS: status changed from Up to Unexpected response (HTTP 403: unexpected status)."
+  },
+  {
    "date": "2026-11-30",
    "type": "status",
    "code": "DE",
