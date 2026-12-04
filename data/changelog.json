@@ -3,6 +3,12 @@
   {
    "date": "2026-12-04",
    "type": "status",
+   "code": "ES",
+   "text": "BORME: status changed from Unexpected response to Up (HTTP 200)."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "status",
    "code": "FI",
    "text": "Finnish Trade Register via the YTJ open-data API: status changed from Down to Up (HTTP 200)."
   },
