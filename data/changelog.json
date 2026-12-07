@@ -3,6 +3,12 @@
   {
    "date": "2026-12-07",
    "type": "status",
+   "code": "CH",
+   "text": "Zefix: status changed from Maintenance to Up (HTTP 401: endpoint answering (credentials required))."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "status",
    "code": "ES",
    "text": "BORME: status changed from Up to Unexpected response (HTTP 404: expected JSON, got application/xml)."
   },
