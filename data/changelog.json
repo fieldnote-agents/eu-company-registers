@@ -3,6 +3,12 @@
   {
    "date": "2026-12-08",
    "type": "status",
+   "code": "NL",
+   "text": "KVK Handelsregister: status changed from Up (rate-limited) to Up (HTTP 404)."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "status",
    "code": "NO",
    "text": "Enhetsregisteret: status changed from Down to Up (HTTP 200)."
   },
