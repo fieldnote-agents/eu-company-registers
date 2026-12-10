@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "date": "2026-12-10",
+   "type": "status",
+   "code": "NL",
+   "text": "KVK Handelsregister: status changed from Up to Up (rate-limited) (HTTP 429: answering, but rate-limited)."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "status",
+   "code": "ES",
+   "text": "BORME: status changed from Up to Unexpected response (HTTP 404: expected JSON, got application/xml)."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "status",
+   "code": "EU",
+   "text": "BRIS: status changed from Unexpected response to Up (HTTP 200)."
+  },
+  {
    "date": "2026-12-09",
    "type": "status",
    "code": "NL",
