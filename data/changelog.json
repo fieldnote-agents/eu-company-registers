@@ -4,6 +4,12 @@
    "date": "2026-12-17",
    "type": "status",
    "code": "EE",
+   "text": "e-Business Register (e-Äriregister): status changed from Unknown to Up (HTTP 200)."
+  },
+  {
+   "date": "2026-12-17",
+   "type": "status",
+   "code": "EE",
    "text": "e-Business Register (e-Äriregister): status changed from Up to Unknown (HTTP 403: bot protection in front of the site; cannot tell if the register is up)."
   },
   {
