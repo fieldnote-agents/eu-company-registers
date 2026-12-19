@@ -1,6 +1,12 @@
 {
  "entries": [
   {
+   "date": "2026-12-19",
+   "type": "status",
+   "code": "EU",
+   "text": "VIES: status changed from Up to Down (No response (The read operation timed out))."
+  },
+  {
    "date": "2026-12-18",
    "type": "status",
    "code": "ES",
