@@ -4,6 +4,12 @@
    "date": "2026-12-23",
    "type": "status",
    "code": "ES",
+   "text": "BORME: status changed from Unexpected response to Down (No response ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.))."
+  },
+  {
+   "date": "2026-12-23",
+   "type": "status",
+   "code": "ES",
    "text": "BORME: status changed from Up to Unexpected response (HTTP 404: expected JSON, got application/xml)."
   },
   {
