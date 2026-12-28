@@ -1,6 +1,12 @@
 {
  "entries": [
   {
+   "date": "2026-12-28",
+   "type": "status",
+   "code": "ES",
+   "text": "BORME: status changed from Unexpected response to Up (HTTP 200)."
+  },
+  {
    "date": "2026-12-27",
    "type": "status",
    "code": "DE",
